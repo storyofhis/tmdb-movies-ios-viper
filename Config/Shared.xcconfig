@@ -1,0 +1,8 @@
+// Base build settings for the MyApp target (Debug and Release).
+
+// Empty by default so the app builds without secrets and shows the
+// "API key is missing" error state instead of failing to compile.
+TMDB_API_KEY =
+
+// Optional include: overrides TMDB_API_KEY when Config/Secrets.xcconfig exists.
+#include? "Secrets.xcconfig"

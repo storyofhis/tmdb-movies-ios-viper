@@ -1,0 +1,11 @@
+# Secrets
+Config/Secrets.xcconfig
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcresult
+build/
+
+# macOS
+.DS_Store
